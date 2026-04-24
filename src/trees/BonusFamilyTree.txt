@@ -1,0 +1,7 @@
+Adam:Cain,Abel,Seth
+Cain:Enoch
+Seth:Enos
+Enoch:Irad
+Enos:Kenan
+Irad:Mehujael
+Kenan:Mahalel
